@@ -6,9 +6,7 @@ on:
 permissions:
   contents: read
   issues: read
-engine:
-  id: copilot
-  model: gpt-5-mini
+engine: copilot
 safe-outputs:
   add-labels:
     allowed: [bug, enhancement, question, needs-info]
