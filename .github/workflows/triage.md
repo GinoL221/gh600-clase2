@@ -6,8 +6,9 @@ on:
 permissions:
   contents: read
   issues: read
-engine: copilot
-model-routing: false
+engine:
+  id: copilot
+  model: claude-haiku-4.5
 safe-outputs:
   add-labels:
     allowed: [bug, enhancement, question, needs-info]
